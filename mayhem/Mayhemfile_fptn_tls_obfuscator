@@ -1,0 +1,9 @@
+project: savantenvs/fptn
+target: fptn_tls_obfuscator
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fptn_tls_obfuscator/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tls_obfuscator
+    libfuzzer: true
+    timeout: 10

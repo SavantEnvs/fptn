@@ -1,0 +1,9 @@
+project: savantenvs/fptn
+target: fptn_config_token
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fptn_config_token/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_config_token
+    libfuzzer: true
+    timeout: 10
